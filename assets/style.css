@@ -172,7 +172,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   border: 1px solid var(--line); border-radius: var(--radius-sm);
 }
 .toc-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 700; color: var(--muted); letter-spacing: .02em; }
-.toc ol { margin: 0; padding-left: 18px; }
+.toc ul { margin: 0; padding-left: 0; list-style: none; }
 .toc li { font-size: 15px; line-height: 1.65; margin: 3px 0; }
 .toc li a { color: var(--ink-soft); }
 .toc li a:hover { color: var(--accent-2); }
