@@ -279,6 +279,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .page-prose nav[aria-label="목차"] { background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 18px 22px; }
 .page-prose nav[aria-label="목차"] h2 { margin: 0 0 8px; font-size: 15px; }
 .page-prose nav[aria-label="목차"] h2::before { display: none; }
+.page-prose nav[aria-label="목차"] a { text-decoration: none; color: var(--ink-soft); }
+.page-prose nav[aria-label="목차"] a:hover { color: var(--accent-2); text-decoration: underline; }
+.page-title + .page-prose { padding-top: 4px; }
+.page-title + .page-prose > p:first-of-type { margin-top: 0; }
 .page-prose form { background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 22px; }
 .page-prose label { font-weight: 600; font-size: 15px; }
 .page-prose input[type="text"], .page-prose input[type="email"], .page-prose textarea {
