@@ -271,6 +271,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .related li:last-child { border-bottom: 0; }
 
 /* ---------------------------------------------------------------- static pages */
+.page-title { margin: 14px 0 6px; font-size: clamp(28px, 4vw, 34px); line-height: 1.3; letter-spacing: -0.045em; font-weight: 800; }
+.page-prose { padding-top: 18px; }
 .page-prose h1 { margin: 12px 0 22px; font-size: clamp(28px, 4vw, 34px); line-height: 1.3; letter-spacing: -0.045em; font-weight: 800; }
 .page-prose h2 { margin-top: 42px; }
 .page-prose .meta, .page-prose .updated { color: var(--muted); font-size: 14px; }
